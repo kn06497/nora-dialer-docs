@@ -31,3 +31,7 @@ Deja una fila de títulos y una columna por dato. En Excel, da formato de texto 
 ## Agregar un solo cliente
 
 Usa **Importación simple** para registrar contactos de uno en uno.
+
+::: tip ¿Los clientes vienen de tu CRM?
+Puede cargarlos solo, con la [API de carga de clientes](/api/leads).
+:::

@@ -119,6 +119,14 @@ export const sections: Section[] = [
     ]
   },
   {
+    id: 'api', es: 'Integraciones por API', en: 'API integrations',
+    pages: [
+      { slug: 'overview', es: 'API para integraciones', en: 'Integration API' },
+      { slug: 'leads', es: 'Carga de clientes', en: 'Loading customers' },
+      { slug: 'agent', es: 'Agente: clic para llamar', en: 'Agent: click to call' }
+    ]
+  },
+  {
     id: 'system', es: 'Sistema y ayuda', en: 'System and help',
     pages: [
       { slug: 'health', es: 'Salud del sistema', en: 'System health' },

@@ -31,3 +31,7 @@ Keep one header row and one column per item. In Excel, format the phone column a
 ## Adding a single customer
 
 Use **Simple import** to register contacts one at a time.
+
+::: tip Do the customers come from your CRM?
+It can load them by itself, with the [customer loading API](/en/api/leads).
+:::
