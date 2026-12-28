@@ -29,6 +29,8 @@ Cada fila tiene su reproductor. **Transcripción** abre el análisis:
 
 Si una llamada aún no está transcrita, puedes pedirla desde la misma fila.
 
+Otro sistema puede leer las grabaciones con la [API de grabaciones](/api/recordings).
+
 ::: warning Datos personales
 Las grabaciones contienen datos de clientes. Descarga solo las que necesites y bórralas de tu equipo al terminar.
 :::

@@ -123,6 +123,7 @@ export const sections: Section[] = [
     pages: [
       { slug: 'overview', es: 'API para integraciones', en: 'Integration API' },
       { slug: 'leads', es: 'Carga de clientes', en: 'Loading customers' },
+      { slug: 'recordings', es: 'Grabaciones', en: 'Recordings' },
       { slug: 'agent', es: 'Agente: clic para llamar', en: 'Agent: click to call' }
     ]
   },

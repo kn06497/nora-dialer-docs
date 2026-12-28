@@ -29,6 +29,8 @@ Each row has its own player. **Transcript** opens the analysis:
 
 If a call is not transcribed yet, you can request it from the same row.
 
+Another system can read the recordings with the [recordings API](/en/api/recordings).
+
 ::: warning Personal data
 Recordings contain customer data. Download only those you need and delete them from your computer when you finish.
 :::

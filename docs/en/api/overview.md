@@ -5,6 +5,7 @@ Your CRM or any other system can use Nora without access to its database.
 | API | What it is for | Authentication |
 | --- | --- | --- |
 | [Loading customers](/en/api/leads) | Fill the dialing lists | System token |
+| [Recordings](/en/api/recordings) | Search recordings and download their audio | System token |
 | [Agent (click to call)](/en/api/agent) | Dial, hang up and record the outcome from the CRM | System key and agent token |
 
 Every request goes over **HTTPS** and uses JSON. In the examples, `nora.example.com` is your Nora address.
@@ -18,6 +19,7 @@ bin/nora-engine agentapi client-create "Sales CRM" https://crm.example.com      
 bin/nora-engine agentapi client-create "Sales CRM" https://crm.example.com 203.0.113.7  # that IP only
 bin/nora-engine agentapi client-list
 bin/nora-engine agentapi client-leads <id> on      # allows loading customers; off removes it
+bin/nora-engine agentapi client-recordings <id> on # allows reading the recordings; off removes it
 bin/nora-engine agentapi client-disable <id>       # revokes the key and its tokens
 ```
 
@@ -32,6 +34,7 @@ Requests carry a **token** in the `Authorization: Bearer` header. Each API has i
 | API | How to get the token | How long it lasts |
 | --- | --- | --- |
 | Loading customers | [With the system key](#getting-the-token) | 1 hour |
+| Recordings | [With the system key](#getting-the-token) | 1 hour |
 | Agent | [`login`](/en/api/agent#signing-in-and-getting-the-token), with the system key and the agent's user | 12 hours |
 
 ## Getting the token
