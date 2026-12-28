@@ -33,6 +33,7 @@ Respuesta:
   "recordings": [
     {
       "recording_id": 1700123,
+      "uniqueid": "1798035900.4821",
       "start_time": "2026-12-23 08:25:05",
       "seconds": 184,
       "user": "1025",
@@ -70,6 +71,7 @@ Respuesta:
 | Campo | Qué es |
 | --- | --- |
 | `recording_id` | Número de la grabación |
+| `uniqueid` | Identificador único de la llamada. Se repite si la llamada tiene varias grabaciones; vacío si no hay una llamada registrada |
 | `start_time`, `seconds` | Cuándo empezó y cuánto dura |
 | `user`, `agent` | Usuario y nombre del agente |
 | `lead_id`, `crm_id` | Número del cliente en Nora y en tu CRM |

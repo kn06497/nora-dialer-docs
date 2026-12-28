@@ -33,6 +33,7 @@ Response:
   "recordings": [
     {
       "recording_id": 1700123,
+      "uniqueid": "1798035900.4821",
       "start_time": "2026-12-23 08:25:05",
       "seconds": 184,
       "user": "1025",
@@ -70,6 +71,7 @@ Response:
 | Field | What it is |
 | --- | --- |
 | `recording_id` | Recording number |
+| `uniqueid` | Unique identifier of the call. Repeated when the call has several recordings; empty when no call is recorded for it |
 | `start_time`, `seconds` | When it started and how long it is |
 | `user`, `agent` | The agent's user and name |
 | `lead_id`, `crm_id` | Customer number in Nora and in your CRM |
