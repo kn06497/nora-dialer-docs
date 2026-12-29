@@ -4,6 +4,8 @@ Manual de uso y administración de Nora Dialer, en español e inglés. Es un sit
 
 *User and administration manual for Nora Dialer, in Spanish and English.*
 
+**Sitio publicado · Live site:** https://docs-dialer.nora-solutions.net/
+
 ## Ver y editar
 
 Necesitas Node.js 20 o superior.
