@@ -60,6 +60,14 @@ Open the account and look at the time of the last webhook. If it is old, use **V
 More than 24 hours have passed since the customer's last message. An approved template must be sent.
 :::
 
+::: details Messages stopped going out
+It is usually the Meta token: it expired or Meta stopped accepting it. The panel shows a notice. Generate another with the expiration **Never** and [renew it in the account](/en/whatsapp/meta#renewing-the-token).
+:::
+
+::: details I receive WhatsApp calls but cannot make them
+Most often a valid payment method is missing on Meta's WhatsApp account, or the customer has not given permission. See [WhatsApp calls](/en/whatsapp/calls#if-something-does-not-work).
+:::
+
 ## The panel
 
 ::: details I do not see a menu option

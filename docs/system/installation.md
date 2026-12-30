@@ -19,6 +19,16 @@ La instalación la realiza el equipo de Nora o un integrador autorizado. Esta p�
 Expón a Internet solo lo que necesitan los usuarios y tu proveedor de telefonía. La base de datos y los servicios internos deben quedar accesibles únicamente entre los servidores.
 :::
 
+## Llamadas por WhatsApp
+
+Solo si vas a usar [llamadas por WhatsApp](/whatsapp/calls):
+
+- La central debe recibir de Internet TCP 5061 (señalización) y UDP 10000-20000 (audio), y poder salir por TCP 5061.
+- Su dominio necesita un certificado público, como los de Let's Encrypt. Uno autofirmado no sirve.
+- Si está detrás de un router o cortafuegos, el instalador necesita su IP pública. Sin ella la llamada conecta, pero no hay audio.
+
+Limita TCP 5061 a las redes de Meta si tu cortafuegos lo permite.
+
 ## Puestos de trabajo
 
 | Elemento | Recomendación |

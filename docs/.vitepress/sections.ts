@@ -84,6 +84,8 @@ export const sections: Section[] = [
     id: 'whatsapp', es: 'WhatsApp', en: 'WhatsApp',
     pages: [
       { slug: 'accounts', es: 'Cuentas de WhatsApp', en: 'WhatsApp accounts' },
+      { slug: 'meta', es: 'Conectar con Meta', en: 'Connecting with Meta' },
+      { slug: 'calls', es: 'Llamadas por WhatsApp', en: 'WhatsApp calls' },
       { slug: 'templates', es: 'Plantillas de mensajes', en: 'Message templates' },
       { slug: 'conversations', es: 'Conversaciones y contactos', en: 'Conversations and contacts' }
     ]

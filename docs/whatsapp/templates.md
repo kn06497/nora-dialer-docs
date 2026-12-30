@@ -25,6 +25,12 @@ La revisión suele tardar minutos y puede llegar a un día. Si WhatsApp la recha
 
 ![Elegir las campañas que usan la plantilla](/img/es/plantilla_asignar.webp)
 
+## Pedir permiso para llamar
+
+Marca **Pedir permiso para llamar** al crear la plantilla. El cliente verá la pregunta y elegirá si acepta [llamadas de WhatsApp](/whatsapp/calls) de tu número.
+
+Úsala con quien no te escribe hace más de 24 horas. El número debe tener las llamadas activas.
+
 ## Editar o eliminar
 
 - Al editarla, WhatsApp la revisa de nuevo y no se puede usar hasta que la apruebe.

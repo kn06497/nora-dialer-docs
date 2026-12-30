@@ -28,6 +28,38 @@ WhatsApp only accepts free text during the 24 hours after the customer's last me
 
 During a call, **Message on WhatsApp** does the same with the current customer.
 
+## Calling on WhatsApp
+
+If your campaign handles voice and chat, and the number has calls turned on, the chat shows a phone icon at the top, next to the customer's name.
+
+![Chat with the phone icon next to the customer details](/img/en/agente_wa_chat.webp)
+
+1. Open the chat and select the phone.
+2. Wait while Nora checks the customer's permission.
+3. Do what the window allows:
+
+| Button | When it appears |
+| --- | --- |
+| **Call on WhatsApp** | The customer has already given permission. |
+| **Ask for permission to call** | Permission is missing and the customer wrote in the last 24 hours. |
+| **Choose a template** | Permission is missing and more than 24 hours have passed. Choose a template that includes the request. |
+
+![Request for permission to call the customer](/img/en/agente_wa_permiso.webp)
+
+The customer's answer appears in the chat. Once they accept, select the phone again.
+
+The call is handled like any other: hanging up, recording the outcome and finding the recording work the same way. During the call you can keep writing in your chats.
+
+::: tip Do not insist
+Permission can only be requested once a day and twice a week. After four calls in a row without an answer, WhatsApp withdraws the permission.
+:::
+
+If the call drops as soon as it rings, tell your supervisor the exact time.
+
+## Receiving WhatsApp calls
+
+They enter your queue and are answered in the console, just like a phone call.
+
 ## Transferring and closing
 
 - **Transfer chat** sends the conversation to another campaign on the same number.

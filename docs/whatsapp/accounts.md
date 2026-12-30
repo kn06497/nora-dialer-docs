@@ -10,16 +10,12 @@ Un número de WhatsApp Business conectado por uno de estos proveedores. Se elige
 
 | | Meta (API directa) | 360dialog |
 | --- | --- | --- |
-| Credenciales | Token de acceso, secreto de la aplicación y token de verificación | Una clave de API por número |
-| Recepción de mensajes | Se configura a mano en Meta | Nora la registra al conectar |
+| Credenciales | Token de acceso y secreto de la aplicación | Una clave de API por número |
+| Recepción de mensajes | Nora la configura al conectar | Nora la registra al conectar |
 
 ## Conectar con Meta
 
-1. En Meta for Developers crea una aplicación de tipo Business con WhatsApp y genera un token para enviar mensajes y administrar la cuenta.
-2. En Nora selecciona **Nueva cuenta**, elige **Meta (API directa)** y completa los campos.
-3. Selecciona **Guardar cuenta** y luego **Verificar conexión**.
-4. Copia la **URL del webhook en Meta** y pégala en Meta junto con el token de verificación. Suscribe la aplicación a los mensajes.
-5. Escribe al número desde tu teléfono. La cuenta mostrará la hora del último aviso recibido.
+Selecciona **Conectar con Meta**, pega el token y el secreto de tu aplicación y elige el número. Nora hace el resto. La guía completa, con la forma de obtener esos datos, está en [Conectar con Meta](/whatsapp/meta).
 
 ## Conectar con 360dialog
 
@@ -40,7 +36,7 @@ Al conectar, el número deja de enviar mensajes al sistema que usara antes.
 | **Código de país** | Se agrega a los números que se escriban sin él. |
 | **Token de acceso** | Permite a Nora enviar mensajes. No se vuelve a mostrar. |
 | **Secreto de la aplicación** | Comprueba que los avisos vienen de Meta. |
-| **Token de verificación** | Texto que inventas tú y repites en Meta. |
+| **Token de verificación** | Texto que debe ser igual en Nora y en Meta. **Conectar con Meta** lo crea solo. |
 | **Campaña predeterminada** | Atiende los chats cuando no hay menú. |
 | **Mensaje de bienvenida** | Lo primero que recibe el cliente. |
 
@@ -50,10 +46,6 @@ Al conectar, el número deja de enviar mensajes al sistema que usara antes.
 2. Vuelve a la cuenta y elige la campaña predeterminada.
 3. Si el número atiende varios temas, agrega dos o más **Opciones del menú**: el cliente responde con un número y llega a la campaña correcta.
 
-## Recibir llamadas de WhatsApp
+## Llamadas
 
-En **Llamadas entrantes**, elige la cola que atenderá y selecciona **Activar llamadas**. La llamada entra como cualquier otra y el agente la contesta en su consola.
-
-- WhatsApp exige un límite de al menos 2.000 conversaciones iniciadas por la empresa cada 24 horas.
-- Tu instalador debe habilitar la conexión de voz con WhatsApp.
-- La cola elegida grabará **todas** sus llamadas. Avísalo en el mensaje de bienvenida.
+El mismo número puede recibir llamadas de WhatsApp y tus agentes pueden llamar a los clientes. Consulta [Llamadas por WhatsApp](/whatsapp/calls).

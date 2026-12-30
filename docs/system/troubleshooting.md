@@ -60,6 +60,14 @@ Abre la cuenta y mira la hora del último webhook. Si es antigua, usa **Verifica
 Pasaron más de 24 horas desde el último mensaje del cliente. Hay que enviar una plantilla aprobada.
 :::
 
+::: details Los mensajes dejaron de salir
+Suele ser el token de Meta: venció o Meta dejó de aceptarlo. El panel muestra un aviso. Genera otro con vencimiento **Nunca** y [renuévalo en la cuenta](/whatsapp/meta#renovar-el-token).
+:::
+
+::: details Recibo llamadas de WhatsApp, pero no puedo hacerlas
+Casi siempre falta un método de pago válido en la cuenta de WhatsApp de Meta, o el cliente no ha dado permiso. Revisa [Llamadas por WhatsApp](/whatsapp/calls#si-algo-no-funciona).
+:::
+
 ## El panel
 
 ::: details No veo una opción del menú

@@ -19,6 +19,16 @@ Installation is carried out by the Nora team or an authorized integrator. This p
 Expose to the Internet only what users and your phone provider need. The database and internal services must be reachable only between the servers.
 :::
 
+## WhatsApp calls
+
+Only if you are going to use [WhatsApp calls](/en/whatsapp/calls):
+
+- The PBX must accept TCP 5061 (signaling) and UDP 10000-20000 (audio) from the Internet, and be able to go out through TCP 5061.
+- Its domain needs a public certificate, such as those from Let's Encrypt. A self-signed one does not work.
+- If it is behind a router or firewall, the installer needs its public IP. Without it the call connects, but there is no audio.
+
+Limit TCP 5061 to Meta's networks if your firewall allows it.
+
 ## Workstations
 
 | Item | Recommendation |

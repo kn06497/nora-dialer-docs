@@ -25,6 +25,12 @@ The review usually takes minutes and can take up to a day. If WhatsApp rejects i
 
 ![Choosing the campaigns that use the template](/img/en/plantilla_asignar.webp)
 
+## Asking for permission to call
+
+Check **Ask for permission to call** when creating the template. The customer will see the question and choose whether to accept [WhatsApp calls](/en/whatsapp/calls) from your number.
+
+Use it with anyone who has not written to you for more than 24 hours. The number must have calls turned on.
+
 ## Editing or deleting
 
 - When you edit it, WhatsApp reviews it again and it cannot be used until it is approved.
