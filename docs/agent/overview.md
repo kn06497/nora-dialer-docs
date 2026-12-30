@@ -23,7 +23,7 @@ En el menú de tres líneas abre **Prueba de audio**. Reproduce un tono en tus a
 | Zona | Qué muestra |
 | --- | --- |
 | Barra superior | Llamadas en espera, clientes por llamar, campaña y salida. |
-| Pestañas **Cliente** y **Guion** | Ficha del cliente y texto que te guía. |
+| Pestañas **Cliente**, **Mis métricas** y **Guion** | Ficha del cliente, [cifras de tu día](/agent/my-metrics) y texto que te guía. |
 | Centro | Formulario de la campaña, si tiene uno. |
 | Derecha | Tu estado, el tiempo y los controles de la llamada. |
 | Barra inferior | Equipo, mis llamadas, búsqueda, motivo de pausa, devoluciones e historial. |

@@ -16,7 +16,7 @@ Select **Ready**.
 
 ## Your paused time
 
-The top bar shows how many pauses you have taken and their duration. **Pause history** lists them.
+The top bar shows how many pauses you have taken and their duration. **Pause history** lists them, and [My metrics](/en/agent/my-metrics) compares them by reason.
 
 ::: info Note
 Your supervisor sees your status in real time and is alerted when a pause exceeds its limit.

@@ -27,7 +27,7 @@ Open **Audio test** from the three-line menu. It plays a tone in your headset an
 | Area | What it shows |
 | --- | --- |
 | Top bar | Calls waiting, customers available to dial, campaign and exit. |
-| **Customer** and **Script** tabs | Customer record and the text that guides you. |
+| **Customer**, **My metrics** and **Script** tabs | Customer record, [your day's figures](/en/agent/my-metrics) and the text that guides you. |
 | Center | The campaign form, if there is one. |
 | Right | Your status, the time and the call controls. |
 | Bottom bar | Team, my calls, search, pause reason, callbacks and history. |

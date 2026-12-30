@@ -33,7 +33,7 @@ Select **Search** in the bottom bar and fill in just one field: phone, first nam
 
 ## Reviewing your calls
 
-**My calls** shows those of the date you choose, with their outcome.
+**My calls** shows them with their outcome, and lets you listen to the recording and read the transcript. [More detail](/en/agent/my-calls)
 
 ::: tip The customer hung up
 The console tells you and asks for the outcome. You receive no other call until you record it.

@@ -16,7 +16,7 @@ Selecciona **Listo**.
 
 ## Tu tiempo en pausa
 
-La barra superior muestra cuántas pausas llevas y su duración. **Historial de pausas** las enumera.
+La barra superior muestra cuántas pausas llevas y su duración. **Historial de pausas** las enumera, y [Mis métricas](/agent/my-metrics) las compara por motivo.
 
 ::: info Nota
 Tu supervisor ve tu estado en tiempo real y recibe un aviso cuando una pausa supera su límite.

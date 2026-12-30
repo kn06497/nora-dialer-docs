@@ -25,6 +25,8 @@ export const sections: Section[] = [
       { slug: 'transfers', es: 'Transferir una llamada', en: 'Transferring a call' },
       { slug: 'outcomes-callbacks', es: 'Resultado de la llamada y devoluciones', en: 'Call outcome and callbacks' },
       { slug: 'pauses', es: 'Pausas', en: 'Pauses' },
+      { slug: 'my-calls', es: 'Mis llamadas y grabaciones', en: 'My calls and recordings' },
+      { slug: 'my-metrics', es: 'Mis métricas', en: 'My metrics' },
       { slug: 'whatsapp', es: 'WhatsApp del agente', en: 'WhatsApp for agents' },
       { slug: 'team-chat', es: 'Chat del equipo', en: 'Team chat' }
     ]

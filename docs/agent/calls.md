@@ -33,7 +33,7 @@ Selecciona **Buscar** en la barra inferior y llena un solo dato: teléfono, nomb
 
 ## Revisar tus llamadas
 
-**Mis llamadas** muestra las de la fecha que elijas, con su resultado.
+**Mis llamadas** las muestra con su resultado, y te deja escuchar la grabación y leer la transcripción. [Más detalle](/agent/my-calls)
 
 ::: tip El cliente colgó
 La consola lo avisa y pide el resultado. No recibes otra llamada hasta que lo registres.
