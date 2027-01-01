@@ -10,6 +10,17 @@ _Las personas de la captura son ilustraciones._
 Cada acceso admite **una videollamada a la vez** y su credencial se guarda en el navegador. Sirve para la web que muestras en tus tablets, tótems o computadores de tienda. No sirve para una web pública con muchos visitantes: cada uno tendría que escribir una credencial.
 :::
 
+## Dónde se obtiene
+
+**No se descarga ni se instala nada en tu página.** El componente ya viene con el módulo de video y lo sirve tu propio Nora. Solo necesitas dos cosas:
+
+| Qué | Dónde está |
+| --- | --- |
+| **La dirección** | En **Atención entrante › Videoasistencia**, el enlace **Abrir plugin de Videoasistencia**. Es la que va en el código de abajo |
+| **La credencial** | En esa misma pantalla, al [registrar un acceso](/inbound/video#_2-registrar-cada-dispositivo) |
+
+Al actualizar Nora, el componente se actualiza solo.
+
 ## Antes de empezar
 
 1. El módulo de video debe estar [instalado](/inbound/video#que-hace-falta) y la campaña [habilitada](/inbound/video#_1-habilitar-la-campana).

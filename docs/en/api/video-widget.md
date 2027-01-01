@@ -10,6 +10,17 @@ _The people in the screenshot are illustrations._
 Each access allows **one video call at a time**, and its credential is stored in the browser. It suits the website you show on your tablets, kiosks or store computers. It does not suit a public website with many visitors: each one would have to enter a credential.
 :::
 
+## Where to get it
+
+**There is nothing to download or install on your page.** The component comes with the video module and is served by your own Nora. You only need two things:
+
+| What | Where it is |
+| --- | --- |
+| **The address** | In **Inbound service › Video assistance**, the **Open video assistance plugin** link. It goes in the code below |
+| **The credential** | On that same screen, when you [register an access](/en/inbound/video#_2-register-each-device) |
+
+When Nora is updated, the component is updated too.
+
 ## Before you start
 
 1. The video module must be [installed](/en/inbound/video#what-it-needs) and the campaign [enabled](/en/inbound/video#_1-enable-the-campaign).
