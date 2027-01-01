@@ -32,6 +32,10 @@ Revisa que esté activa, que haya agentes disponibles, que la base tenga registr
 Carga una base nueva, agrega estados marcables, crea una regla de reciclaje o [restablece por estados](/campaigns/data-actions).
 :::
 
+::: details Mi archivo no cargó todos los clientes
+El resultado de la carga dice qué filas se rechazaron y por qué. Lo más común es que Excel haya cambiado los teléfonos a algo como `5.93991E+11`. [Cómo corregir cada motivo](/customers/import#revisar-el-resultado).
+:::
+
 ::: details Hay muchas llamadas abandonadas
 Baja las llamadas por agente libre o conecta más agentes.
 :::

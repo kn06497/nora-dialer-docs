@@ -32,6 +32,10 @@ Check that it is active, that agents are available, that the list has dialable r
 Load a new list, add dialable statuses, create a recycling rule or [reset by status](/en/campaigns/data-actions).
 :::
 
+::: details My file did not load every customer
+The import result says which rows were refused and why. The usual cause is Excel turning the phone numbers into something like `5.93991E+11`. [How to fix each reason](/en/customers/import#checking-the-result).
+:::
+
 ::: details There are many abandoned calls
 Lower the calls per available agent or connect more agents.
 :::
