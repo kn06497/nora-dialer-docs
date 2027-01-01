@@ -19,12 +19,12 @@ When just installed it copies and deletes nothing: it starts when you add the fi
 
 | Route | What it is | What you need |
 | --- | --- | --- |
-| `\\192.168.1.50\recordings` | Windows or NAS folder (SMB) | A user allowed to write. From a domain: `DOMAIN\user`. |
-| `192.168.1.50:/volume1/recordings` | Network folder (NFS) | Allow on the NAS the IP shown on the screen, to read and write. |
+| `\\nas01\recordings` | Windows or NAS folder (SMB) | A user allowed to write. From a domain: `DOMAIN\user`. |
+| `nas01:/volume1/recordings` | Network folder (NFS) | Allow on the NAS the IP shown on the screen, to read and write. |
 | `https://s3.us-east-1.amazonaws.com/bucket` | Cloud (S3): Amazon, Wasabi, Backblaze, MinIO… | An existing bucket and its two keys. |
 | `/mnt/recordings` | Another disk of the server | The disk already connected to the server. |
 
-You can add a folder at the end, such as `\\192.168.1.50\recordings\nora`. With SMB and the cloud it is created for you; with NFS it must exist.
+You can add a folder at the end, such as `\\nas01\recordings\nora`. With SMB and the cloud it is created for you; with NFS it must exist.
 
 ::: tip These do not work
 Google Drive, OneDrive and Dropbox, nor a Windows drive letter such as `Z:\`. Use the network path.

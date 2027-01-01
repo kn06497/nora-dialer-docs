@@ -19,12 +19,12 @@ Recién instalado no copia ni borra nada: empieza cuando agregas el primer almac
 
 | Ruta | Qué es | Qué necesitas |
 | --- | --- | --- |
-| `\\192.168.1.50\grabaciones` | Carpeta de Windows o NAS (SMB) | Un usuario con permiso de escritura. Si es de un dominio: `DOMINIO\usuario`. |
-| `192.168.1.50:/volume1/grabaciones` | Carpeta de red (NFS) | Autorizar en el NAS la IP que indica la pantalla, con lectura y escritura. |
+| `\\nas01\grabaciones` | Carpeta de Windows o NAS (SMB) | Un usuario con permiso de escritura. Si es de un dominio: `DOMINIO\usuario`. |
+| `nas01:/volume1/grabaciones` | Carpeta de red (NFS) | Autorizar en el NAS la IP que indica la pantalla, con lectura y escritura. |
 | `https://s3.us-east-1.amazonaws.com/contenedor` | Nube (S3): Amazon, Wasabi, Backblaze, MinIO… | Un contenedor ya creado y sus dos claves. |
 | `/mnt/grabaciones` | Otro disco del servidor | El disco ya conectado al servidor. |
 
-Puedes añadir una carpeta al final, como `\\192.168.1.50\grabaciones\nora`. En SMB y en la nube se crea sola; en NFS debe existir.
+Puedes añadir una carpeta al final, como `\\nas01\grabaciones\nora`. En SMB y en la nube se crea sola; en NFS debe existir.
 
 ::: tip No sirven
 Google Drive, OneDrive ni Dropbox, ni una letra de unidad de Windows como `Z:\`. Usa la ruta de red.
