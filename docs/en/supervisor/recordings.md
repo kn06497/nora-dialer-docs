@@ -29,6 +29,8 @@ Each row has its own player. **Transcript** opens the analysis:
 
 If a call is not transcribed yet, you can request it from the same row.
 
+Old recordings may be on another machine or in the cloud ([storage](/en/settings/backup)). They are played the same way; if that machine does not respond, a notice appears and you can try again later.
+
 Another system can read the recordings with the [recordings API](/en/api/recordings).
 
 ::: warning Personal data

@@ -24,4 +24,4 @@ Each server has a card with the time of its last report. Further down, the histo
 | --- | --- |
 | A server without a report | Tell your technical administrator: it may be off or without network. |
 | Processor or memory above 90% for a sustained time | Lower the dialing intensity and check whether recording analysis runs during calling hours. |
-| Disk above 80% | Set up [backup and cleanup](/en/settings/backup). |
+| Disk above 80% | Set up [storage and cleanup](/en/settings/backup). |

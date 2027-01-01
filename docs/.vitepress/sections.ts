@@ -116,7 +116,7 @@ export const sections: Section[] = [
       { slug: 'phone-lines', es: 'Líneas telefónicas', en: 'Phone lines' },
       { slug: 'amd', es: 'Detección de buzón de voz', en: 'Answering machine detection' },
       { slug: 'analysis', es: 'Análisis de conversaciones', en: 'Conversation analysis' },
-      { slug: 'backup', es: 'Respaldo de grabaciones', en: 'Recordings backup' },
+      { slug: 'backup', es: 'Almacenamiento de grabaciones', en: 'Recordings storage' },
       { slug: 'advanced', es: 'Ajustes avanzados', en: 'Advanced settings' },
       { slug: 'license', es: 'Mi licencia', en: 'My license' },
       { slug: 'team-chat', es: 'Ajustes y revisión del chat del equipo', en: 'Team chat settings and review' }

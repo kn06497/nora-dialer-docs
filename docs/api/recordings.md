@@ -112,6 +112,7 @@ Las llamadas archivadas no se incluyen.
 | 401 | `invalid_token` | El token falta o venció: [pide otro](/api/overview#obtener-el-token) |
 | 403 | `recordings_not_allowed` | Pide el permiso de lectura |
 | 403 | `ip_not_allowed`, `https_required` | Revisa la IP autorizada y usa HTTPS |
-| 404 | `recording_not_found` | No existe o su audio ya no está en el servidor |
+| 404 | `recording_not_found` | No existe o su audio ya se borró |
+| 503 | `storage_unavailable` | El audio está en un almacenamiento que ahora no responde. Vuelve a pedirlo más tarde |
 | 422 | `invalid_request` | Revisa las fechas y los filtros: `message` dice cuál |
 | 500 | `internal_error` | Reintenta |

@@ -23,7 +23,7 @@ Usa el selector **Campaña** para ver una sola.
 
 ![Salud de la operación, llamadas por hora y resultados](/img/es/inicio_agentes.webp)
 
-Reúne en una lista lo que conviene revisar: agentes conectados, llamadas en espera, equipo en pausa, tasa de conexión, transcripción y respaldo de grabaciones. El punto verde indica que está bien; con otro color, el texto dice dónde mirar.
+Reúne en una lista lo que conviene revisar: agentes conectados, llamadas en espera, equipo en pausa, tasa de conexión, transcripción y almacenamiento de grabaciones. El punto verde indica que está bien; con otro color, el texto dice dónde mirar.
 
 ## Más abajo
 

@@ -23,7 +23,7 @@ Use the **Campaign** selector to see only one.
 
 ![Operation health, calls per hour and outcomes](/img/en/inicio_agentes.webp)
 
-It lists what is worth checking: connected agents, waiting calls, paused team, connection rate, transcription and recording backup. A green dot means it is fine; with another color, the text says where to look.
+It lists what is worth checking: connected agents, waiting calls, paused team, connection rate, transcription and recordings storage. A green dot means it is fine; with another color, the text says where to look.
 
 ## Further down
 

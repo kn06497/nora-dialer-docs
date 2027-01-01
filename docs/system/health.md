@@ -24,4 +24,4 @@ Cada servidor tiene su tarjeta con la hora del último reporte. Más abajo, el h
 | --- | --- |
 | Un servidor sin reporte | Avisa a tu administrador técnico: puede estar apagado o sin red. |
 | Procesador o memoria sobre 90 % de forma sostenida | Baja la intensidad de marcado y revisa si el análisis de grabaciones corre en horario de llamadas. |
-| Disco sobre 80 % | Configura el [respaldo y la limpieza](/settings/backup). |
+| Disco sobre 80 % | Configura el [almacenamiento y la limpieza](/settings/backup). |

@@ -112,6 +112,7 @@ Archived calls are not included.
 | 401 | `invalid_token` | The token is missing or expired: [get another](/en/api/overview#getting-the-token) |
 | 403 | `recordings_not_allowed` | Ask for permission to read |
 | 403 | `ip_not_allowed`, `https_required` | Check the allowed IP and use HTTPS |
-| 404 | `recording_not_found` | It does not exist or its audio is no longer on the server |
+| 404 | `recording_not_found` | It does not exist or its audio was deleted |
+| 503 | `storage_unavailable` | The audio is in a storage that is not responding now. Ask for it again later |
 | 422 | `invalid_request` | Check the dates and filters: `message` says which one |
 | 500 | `internal_error` | Retry |

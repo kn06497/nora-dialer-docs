@@ -36,4 +36,4 @@ A summary of the components, for those who evaluate or manage the platform.
 
 ## Optional external services
 
-They are used only if you set them up: WhatsApp (Meta or 360dialog), Azure Speech for synthesized voice, an AI provider for the assistant and S3 storage for backups.
+They are used only if you set them up: WhatsApp (Meta or 360dialog), Azure Speech for synthesized voice, an AI provider for the assistant and a storage (NAS, network folder or S3) for the recordings.

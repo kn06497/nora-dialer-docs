@@ -29,6 +29,8 @@ Cada fila tiene su reproductor. **Transcripción** abre el análisis:
 
 Si una llamada aún no está transcrita, puedes pedirla desde la misma fila.
 
+Las grabaciones antiguas pueden estar en otro equipo o en la nube ([almacenamiento](/settings/backup)). Se escuchan igual; si ese equipo no responde, aparece un aviso y basta con reintentar más tarde.
+
 Otro sistema puede leer las grabaciones con la [API de grabaciones](/api/recordings).
 
 ::: warning Datos personales
