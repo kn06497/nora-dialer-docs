@@ -28,6 +28,12 @@ Es para **marcación manual**. Mientras usa el teléfono del CRM, el agente est�
 
 El botón rojo **cuelga**. El de las flechas abre la [consola completa](#ver-la-consola-completa).
 
+## Dónde se obtiene
+
+**No se descarga ni se instala nada en tu CRM.** El teléfono lo sirve tu propio Nora y se muestra con el código de esta página. Solo necesitas una **clave**: la crea el administrador en el servidor de Nora con [`client-create`](/api/overview#dar-de-alta-un-sistema) y se la entrega a quien programa el CRM.
+
+La dirección del teléfono no es fija: Nora entrega una nueva cada vez que el agente entra.
+
 ## Antes de empezar
 
 | Dónde | Qué hace falta |

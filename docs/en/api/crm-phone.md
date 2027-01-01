@@ -28,6 +28,12 @@ It is for **manual dialing**. While using the CRM's phone, the agent is paused a
 
 The red button **hangs up**. The one with the arrows opens the [full console](#showing-the-full-console).
 
+## Where to get it
+
+**There is nothing to download or install in your CRM.** The phone is served by your own Nora and shown with the code on this page. You only need a **key**: the administrator creates it on the Nora server with [`client-create`](/en/api/overview) and gives it to whoever develops the CRM.
+
+The phone's address is not fixed: Nora provides a new one each time the agent signs in.
+
 ## Before you start
 
 | Where | What it needs |
