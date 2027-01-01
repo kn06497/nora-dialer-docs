@@ -4,51 +4,72 @@
 
 ## Datos de la campaña
 
+![Nombre, grupo dueño y llamadas entrantes](/img/es/camp_s_datos.webp)
+
 | Campo | Para qué sirve |
 | --- | --- |
-| **Nombre de campaña** | Nombre que ven los supervisores y los agentes. |
+| **Nombre de campaña** | El que ven supervisores y agentes, hasta 40 caracteres. |
 | **Descripción** | Opcional. Una nota para quien administre la campaña. |
-| **Grupo de usuarios** | Grupo dueño de la campaña; define quién puede verla y editarla. |
-| **Activa** | Una campaña inactiva no marca ni recibe agentes. |
-| **Recibir llamadas entrantes** | La campaña también recibe llamadas entrantes. |
-| **Grupos atendidos** | Grupos de atención entrante cuyas llamadas atiende esta campaña. |
-| **El agente elige sus grupos entrantes** | No: cada agente atiende todos los grupos de la campaña, sin elegir nada. Sí: los elige al iniciar sesión. El cambio aplica a los agentes que inicien sesión después. |
+| **Grupo de usuarios** | Grupo dueño: define qué administradores pueden verla y editarla. |
+| **Activa** | Apagada, no marca y nadie puede entrar en ella. |
+| **Recibir llamadas entrantes** | Los agentes de esta campaña también atienden llamadas que entran. |
+| **Grupos atendidos** | De qué [equipos de atención](/inbound/teams) reciben llamadas. Sin ninguno marcado, no entra nada. |
+| **El agente elige sus grupos entrantes** | No: atiende todos los marcados. Sí: los escoge al iniciar sesión. |
+
+::: warning Las campañas manuales no reciben llamadas
+Si el tipo es **Manual**, los agentes no reciben llamadas entrantes aunque lo actives. Usa **Entrante**, **Progresiva** o **Predictiva**.
+:::
 
 ## Canal
 
 Define si el equipo atiende llamadas, WhatsApp o ambos.
 
-![Llamadas entrantes y canal de la campaña](/img/es/camp_general2.webp)
+![Canal de voz y chat con reparto mixto](/img/es/camp_s_canal.webp)
 
 | Campo | Para qué sirve |
 | --- | --- |
-| **Canal** | Define si el agente atiende llamadas, conversaciones digitales o ambas. |
-| **Cuenta digital** | Número de WhatsApp que atiende la campaña. Se crea en Canales digitales. |
-| **Chats simultáneos por agente** | Cuántas conversaciones atiende a la vez cada agente, de 1 a 10. |
-| **Recibir voz con chats abiertos** | Si el agente sigue recibiendo llamadas mientras tiene chats abiertos. |
-| **Lista para nuevos contactos** | Los contactos nuevos se guardan en una lista de esta campaña. |
-| **Minutos hasta el cierre por inactividad** | Tiempo sin actividad tras el cual se cierra el chat. El valor inicial es 60. |
-| **Minutos hasta el aviso de espera** | Tiempo de espera en cola antes de avisar al cliente. El valor inicial es 5. |
-| **Mensaje fuera de horario** | El cliente recibe este mensaje y permanece en cola hasta la apertura. |
+| **Canal** | **Voz**, **Chat** o **Voz y chat**. Los demás campos aparecen al incluir chat. |
+| **Cuenta digital** | Número de WhatsApp que atiende la campaña. Se crea en [Cuentas](/whatsapp/accounts). |
+| **Chats simultáneos por agente** | Cuántas conversaciones lleva a la vez cada uno, de 1 a 10. |
+| **Reparto de chats** | Cómo llega cada conversación a un agente. Ver abajo. |
+| **Minutos en el pool antes de asignarlo** | Solo en el reparto mixto: cuánto espera a que alguien lo tome. |
+| **Minutos sin respuesta para reasignarlo** | Si el agente no contesta en ese tiempo y hay otro disponible, el chat vuelve a la cola. 0 = nunca. |
+| **Recibir voz con chats abiertos** | No: mientras tenga chats, no le entran llamadas. |
+| **Lista para nuevos contactos** | Base de esta campaña donde se guarda a quien escribe por primera vez. Es obligatoria para activar la campaña. |
+| **Minutos hasta el cierre por inactividad** | Sin mensajes durante ese tiempo, el chat se cierra. Inicial: 60. |
+| **Minutos hasta el aviso de espera** | Cuánto espera el cliente en cola antes de recibir un aviso. Inicial: 5. |
+| **Mensaje fuera de horario** | Lo recibe quien escribe con la campaña cerrada. Su chat queda en cola hasta la apertura. |
 
-Para usar WhatsApp necesitas antes una [cuenta](/whatsapp/accounts).
+### Cómo se reparten los chats
+
+| Opción | Qué pasa | Cuándo conviene |
+| --- | --- | --- |
+| **Automático** | El sistema asigna cada chat a un agente disponible. | Quieres respuesta rápida y carga pareja. |
+| **Pool** | Los agentes ven quién espera y toman el que van a atender. | El equipo reconoce a sus clientes. |
+| **Mixto** | Empieza en el pool y, si nadie lo toma, se asigna solo. | Quieres las dos cosas sin que nadie quede esperando. |
+
+::: tip Tipo de campaña y chat
+Con **Chat**, la campaña pasa a **Manual** porque no marca sola. Con **Voz y chat** no se puede usar **Automática**.
+:::
 
 ## Horario
 
-| Campo | Para qué sirve |
-| --- | --- |
-| **Horario de llamada** | Horario permitido para llamar, según la hora del cliente. |
+**Horario de llamada** es la franja en que se permite llamar, **según la hora del cliente** y no la tuya. Fuera de ella sus números esperan. También define cuándo se envía el mensaje fuera de horario en WhatsApp.
 
 Los horarios se crean en [Horarios para llamar](/inbound/schedules).
 
 ## Listas de bloqueo
 
+![Listas de números que no se llaman](/img/es/camp_s_bloqueo.webp)
+
 | Campo | Para qué sirve |
 | --- | --- |
-| **Usar lista general de bloqueo** | Respeta la lista general de números bloqueados. |
-| **Usar lista de esta campaña** | Respeta la lista de bloqueo propia de esta campaña. |
-| **Lista de bloqueo de otra campaña** | Usa también la lista de bloqueo de otra campaña. _(opción avanzada)_ |
+| **Usar lista general de bloqueo** | No llama a los números de la lista de toda la empresa. |
+| **Usar lista de esta campaña** | No llama a los que pidieron no recibir llamadas de esta campaña. |
+| **Lista de bloqueo de otra campaña** | Respeta también la de otra campaña. _(opción avanzada)_ |
 
-::: warning Atención
-Al crear una campaña, las listas de bloqueo vienen apagadas. Actívalas si tu empresa registra a quienes pidieron no ser llamados. Consulta [Lista «No llamar»](/settings/do-not-call).
+En las dos primeras, **AREACODE** bloquea además prefijos completos; está pensada para la numeración de Estados Unidos. Fuera de allí usa **Sí**.
+
+::: warning Vienen apagadas
+Al crear una campaña las listas de bloqueo están en **No**. Actívalas si registras a quienes pidieron no ser llamados. Consulta [Lista «No llamar»](/settings/do-not-call).
 :::

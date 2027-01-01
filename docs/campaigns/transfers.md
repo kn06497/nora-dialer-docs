@@ -6,30 +6,34 @@ Define a qué equipos y números puede pasar llamadas el agente.
 
 | Campo | Para qué sirve |
 | --- | --- |
-| **Permitir transferencias** | Permite transferir llamadas a grupos de atención. |
-| **Destinos permitidos** | Grupos de atención a los que el agente puede transferir. |
-| **Destino predeterminado** | Grupo que aparece preseleccionado al transferir. |
-| **Número de conferencia 1** | Destino guardado que el agente puede elegir al transferir o llamar a tres. _(opción avanzada)_ |
-| **Número de conferencia 2** | Destino guardado que el agente puede elegir al transferir o llamar a tres. _(opción avanzada)_ |
-| **Número de conferencia 3** | Destino guardado que el agente puede elegir al transferir o llamar a tres. _(opción avanzada)_ |
-| **Número de conferencia 4** | Destino guardado que el agente puede elegir al transferir o llamar a tres. _(opción avanzada)_ |
-| **Número de conferencia 5** | Destino guardado que el agente puede elegir al transferir o llamar a tres. _(opción avanzada)_ |
-| **CID tripartito** | Número que verá el tercero en una llamada de tres. _(opción avanzada)_ |
-| **Prefijo tripartito** | Prefijo que se antepone al marcar la tercera parte. _(opción avanzada)_ |
-| **Registrar colgado tripartito** | Registra cuando el cliente cuelga durante una llamada de tres. _(opción avanzada)_ |
-| **Segundos de colgado tripartito** | Segundos de espera antes de actuar si el cliente cuelga. _(opción avanzada)_ |
-| **Acción al colgar** | Qué hacer cuando el cliente cuelga en una llamada de tres. _(opción avanzada)_ |
-| **Detener grabación tripartita** | Detiene la grabación cuando se une el tercero. _(opción avanzada)_ |
-| **Grabar al colgar en transferencia** | Inicia una grabación nueva al colgar el agente en una transferencia. _(opción avanzada)_ |
+| **Permitir transferencias** | Apagado, el agente no puede pasar llamadas a otros equipos. |
+| **Destinos permitidos** | [Equipos de atención](/inbound/teams) a los que puede transferir. |
+| **Destino predeterminado** | El que aparece elegido al abrir la transferencia. |
 
 ## Preajustes
 
-Un preajuste guarda un destino externo con nombre, para que el agente no lo escriba.
+Guardan un número externo con nombre, para que el agente no lo escriba.
 
-1. Selecciona **Agregar** en **Preajustes de transferencia**.
-2. Escribe el nombre y el número.
-3. Si el destino tiene un menú, escribe los tonos que se marcarán al conectar.
-4. Activa **Ocultar número** si el agente no debe verlo.
-5. Guarda los cambios.
+![Dos destinos guardados con nombre](/img/es/camp_s_preajustes.webp)
+
+| Campo | Para qué sirve |
+| --- | --- |
+| **Nombre del preajuste** | Lo que ve el agente, por ejemplo «Bodega». |
+| **Número** | A dónde se llama. |
+| **Tonos DTMF** | Teclas que se marcan al conectar, si el destino tiene un menú. Una coma es una pausa: `1,2`. |
+| **Ocultar número** | El agente ve el nombre, no el número. |
 
 El agente los encuentra en [Transferir una llamada](/agent/transfers).
+
+## Opciones avanzadas
+
+![Números de conferencia y llamada de tres](/img/es/camp_s_transfer.webp)
+
+| Campo | Para qué sirve |
+| --- | --- |
+| **Número de conferencia 1 a 5** | Destinos rápidos para transferir o llamar a tres. Los preajustes hacen lo mismo y muestran un nombre. |
+| **Prefijo tripartito** | Línea por la que sale la llamada al tercero. Vacío = la troncal de la campaña. |
+
+::: tip Opciones que hoy no cambian nada
+**CID tripartito**, **Registrar colgado tripartito**, **Segundos de colgado tripartito**, **Acción al colgar**, **Detener grabación tripartita** y **Grabar al colgar en transferencia** vienen de versiones anteriores y la pantalla actual del agente no las usa. Déjalas como están.
+:::

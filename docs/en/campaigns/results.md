@@ -1,30 +1,76 @@
 # Results: statuses, pauses and retries
 
-![Dialable statuses of the campaign](/img/en/camp_resultados.webp)
+![Results tab of a campaign](/img/en/camp_resultados.webp)
 
-## Statuses and pauses
+## Statuses and outcome
 
 | Field | What it does |
 | --- | --- |
-| **Dialable statuses** | Only leads with one of these statuses are dialed. |
-| **Disposition screen** | Whether the agent must choose a disposition when ending the call. _(advanced option)_ |
-| **Disposition status** | Status assigned when the disposition screen is hidden. _(advanced option)_ |
+| **Dialable statuses** | Only customers whose last outcome is checked here are called. |
+| **Outcome when the call or chat ends** | Whether the agent must choose an outcome. See below. |
+| **Automatic outcome** | The one saved when choosing an outcome is not enabled. |
 
-::: tip Tip
-“No answer” and “Busy” are usually dialable. “Sale” and “Not interested” should not be: you would call people who already answered.
+| Outcome | What happens at the end |
+| --- | --- |
+| **Enabled** | The agent chooses the outcome before continuing. |
+| **Disabled** | The automatic outcome is saved and they continue right away. |
+| **Chosen by an external system (API)** | Another system must send the outcome. Use it only with an integration in place. |
+
+::: tip Which statuses to check
+New, no answer and busy are usually dialable. Sale, not interested and do not call should not be: you would call again someone who already answered.
 :::
 
-### Campaign statuses
+::: warning If nobody gets calls
+Check that the new status is among the dialable ones. Without it, customers just loaded are never called.
+:::
 
-These are outcomes only this campaign uses, such as “Payment promise”. Add the code, the description and what it represents: sale, customer contact, not interested, callback or other. Those shared by all campaigns are in [Call outcomes](/en/settings/outcomes).
+## Campaign statuses
 
-### Pause reasons
+They are outcomes only this campaign uses, such as "Payment promise". Those shared by all campaigns are in [Call outcomes](/en/settings/outcomes).
 
-They are what the agent chooses when pausing. Write the name; the code is generated for you. You can set a limit in minutes: when it is exceeded, the supervisor sees an alert. If the campaign has reasons, choosing one is required.
+![Outcomes of the campaign itself](/img/en/camp_s_propios.webp)
 
-### Lead recycling
+Type a code of up to 6 letters or numbers, the description the agent will see and what it represents. The latter decides how it counts in reports:
 
-It retries without waiting for the list to be reset. Each rule says which outcome is retried, how many minutes to wait and how many times. There are suggested rules:
+| Mark | How it counts |
+| --- | --- |
+| **Human answer** | A person answered. |
+| **Contact** | The customer was reached. |
+| **Sale** | It adds up as a sale. |
+| **Not interested** | The customer turned down the offer. |
+| **Callback** | They must be called back. |
+| **Do not call** | They asked not to get more calls. |
+| **Unworkable** | The number or the data is no use. |
+| **Completed** | The work is finished. |
+
+You can check several: a payment promise is **Human answer** and **Contact**.
+
+## Pause reasons
+
+What the agent chooses when pausing.
+
+![Pause reasons with their limit in minutes](/img/en/camp_s_pausas.webp)
+
+1. Select a suggestion or **Other reason** and type the name. The code is generated for you.
+2. If you want, set a limit in minutes. When it is exceeded, the supervisor sees an alert. Empty = no limit.
+3. Save the changes.
+
+If the campaign has reasons, choosing one is required. If it has none, the pause is recorded without a reason.
+
+## Lead recycling
+
+It tries again those who did not answer, the same day and without resetting the list.
+
+![Retry rules and suggestions](/img/en/camp_s_reciclaje.webp)
+
+| Field | What it does |
+| --- | --- |
+| **Status to recycle** | Which outcome is tried again. |
+| **Wait between attempts (minutes)** | How long it waits before calling again. |
+| **Maximum attempts** | How many times it insists. |
+| **Active** | Turns the rule off without deleting it. |
+
+The suggested rules are added with one click:
 
 | Outcome | Wait | Attempts |
 | --- | --- | --- |
@@ -36,15 +82,40 @@ It retries without waiting for the list to be reset. Each rule says which outcom
 
 ## Dialing queue (hopper)
 
-The hopper is the group of customers ready to be dialed. Nora refills it automatically.
+These are the customers ready to be dialed. Nora fills it with those that meet the status, the schedule, the filter and the block lists.
+
+![Level, order and advanced options of the queue](/img/en/camp_s_hopper.webp)
 
 | Field | What it does |
 | --- | --- |
-| **Minimum hopper level** | Leads kept ready for dialing. 500 or more is recommended for predictive campaigns. |
-| **Clear hopper when saving** | Clears loaded leads and reloads them. Use after changing lists, order or filters. |
-| **Load order** | Order in which leads are loaded for dialing. |
-| **Randomize order** | Shuffles the load order. _(advanced option)_ |
-| **Secondary order** | Tie-breaking criterion for the load order. _(advanced option)_ |
-| **List mix** | Active list mix for the campaign. _(advanced option)_ |
-| **Lead filter** | Filter limiting which leads are loaded. _(advanced option)_ |
-| **Allow sign-in without leads** | Allows agents to sign in even when there are no leads. _(advanced option)_ |
+| **Minimum hopper level** | How many customers it keeps ready. For predictive, 500 or more is advisable. |
+| **Clear hopper when saving** | Discards those loaded and loads them again. Use it if you changed lists, order or filter and want it to take effect now. |
+| **Load order** | Which customers it starts with. See below. |
+| **Randomize order** | Shuffles the chosen order. _(advanced option)_ |
+| **Secondary order** | Breaks ties: `LEAD` by loading order, `CALLTIME` by last call and `VENDOR` by customer code, ascending or descending. _(advanced option)_ |
+| **List mix** | Spreads calls across several lists in proportion, if you have a mix created. _(advanced option)_ |
+| **Lead filter** | Limits who is called, for example to one province. _(advanced option)_ |
+| **Allow sign-in without leads** | Yes: the agent can sign in even if there is nobody to call. _(advanced option)_ |
+
+| You want to start with | Choose |
+| --- | --- |
+| The first ones loaded | **Descending** |
+| The last ones loaded | **Ascending** |
+| Those called the fewest times | Descending, by attempts |
+| Those not called for the longest | Descending, by last call |
+| Those with the highest priority in the list | Ascending, by priority |
+| No order | **Random** |
+
+::: warning The names read backwards
+Here "descending" goes through the list from top to bottom: it starts with the lowest value. That is why descending by attempts calls first those with the fewest.
+:::
+
+The options that mention every 2nd, 3rd or later new lead insert a new customer every so many, so they are not left to the end.
+
+Below you can see the customers in the queue right now:
+
+![Customers ready to be dialed](/img/en/camp_s_hopper_tabla.webp)
+
+### The queue is empty
+
+Check in this order: that the campaign and the list are active, that there are dialable customers in [Data and actions](/en/campaigns/data-actions), that the dialable statuses include your customers' status, that it is time to call them and that the filter does not exclude them.

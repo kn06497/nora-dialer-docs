@@ -1,49 +1,93 @@
 # Agentes: pantalla, CRM y grabación
 
-![Formulario y CRM de la campaña](/img/es/camp_agentes.webp)
+![Pestaña Agentes de una campaña](/img/es/camp_agentes.webp)
 
 ## Formulario y CRM
 
+![Formulario obligatorio y enlace al CRM](/img/es/camp_s_formulario.webp)
+
 | Campo | Para qué sirve |
 | --- | --- |
-| **Formulario de captura** | Formulario que el agente completa durante la llamada. |
-| **Exigir formulario** | Si está activo, el agente no puede cerrar la llamada sin completar el formulario. |
-| **Cuándo abrir el CRM** | Manual: el agente pulsa el botón del CRM. Automática: se abre sola al conectar la llamada. |
-| **Dónde abrir el CRM** | El CRM debe permitir que se incruste para mostrarse en la vista del agente. |
-| **Dirección del CRM** | Enlace al CRM externo. Puedes enviarle datos del lead. |
-| **Dirección del CRM 2** | Segundo enlace opcional, con los mismos datos disponibles. |
+| **Formulario de captura** | [Formulario](/campaigns/forms) que el agente llena durante la llamada. Solo aparecen los publicados. |
+| **Exigir formulario** | No puede cerrar la llamada sin completarlo. |
+| **Cuándo abrir el CRM** | **Manual**: con un botón. **Automática**: se abre solo al conectar la llamada. |
+| **Dónde abrir el CRM** | Dentro de la pantalla del agente o en una pestaña nueva. |
+| **Dirección del CRM** | Enlace a tu sistema. Debe empezar por `http://` o `https://`. |
+| **Dirección del CRM 2** | Un segundo enlace opcional. |
 
-Para enviar datos al CRM, selecciona el dato bajo la dirección y se inserta en el enlace. También sirve el nombre de un campo personalizado de la base. Debajo aparece un ejemplo con datos de prueba.
+### Enviar datos del cliente al CRM
+
+Selecciona un dato bajo la dirección y se inserta donde está el cursor. Al abrirse, Nora lo reemplaza por el del cliente. Este enlace:
+
+```
+https://crm.ejemplo.com/ficha?id=--A--lead_id--B--&tel=--A--phone_number--B--
+```
+
+se abre así:
+
+```
+https://crm.ejemplo.com/ficha?id=10452&tel=0991234567
+```
+
+También sirve el nombre de un campo propio de la base, por ejemplo `--A--cedula--B--`.
+
+::: tip El CRM no se ve dentro de la pantalla
+Algunos sistemas no permiten mostrarse dentro de otro. Elige **En una pestaña nueva**.
+:::
 
 ## Pantalla del agente
 
-![Datos para el CRM y opciones de la pantalla del agente](/img/es/camp_agentes2.webp)
+![Opciones de la pantalla del agente](/img/es/camp_s_pantalla.webp)
 
 | Campo | Para qué sirve |
 | --- | --- |
-| **Ocultar botón de colgar** | Oculta el botón de colgar al agente. _(opción avanzada)_ |
-| **Método de colgado** | Cómo se cuelga la llamada desde la pantalla del agente. _(opción avanzada)_ |
-| **Activar alerta en el navegador** | Avisa al agente en el navegador cuando entra una llamada. _(opción avanzada)_ |
-| **Tipo de alerta** | Forma en que se muestra el aviso. _(opción avanzada)_ |
-| **Sonido de alerta** | Sonido del aviso. _(opción avanzada)_ |
-| **Volumen de alerta** | Volumen del aviso, de 0 a 100. _(opción avanzada)_ |
-| **Máximo de agentes conectados** | Máximo de agentes conectados a la vez. 0 = sin límite. _(opción avanzada)_ |
-| **Máximo de llamadas entrantes** | Máximo de llamadas entrantes a la vez. 0 = sin límite. _(opción avanzada)_ |
-| **Reprogramar llamadas** | Permite al agente reprogramar una llamada. |
-| **Asignar la próxima llamada** | Cómo se elige al agente que recibe la próxima llamada. |
-| **Buscar leads** | Permite al agente buscar leads. _(opción avanzada)_ |
-| **Bloquear edición de cliente** | El agente no puede editar los datos del cliente. _(opción avanzada)_ |
-| **Bloquear edición de teléfono** | El agente no puede editar el teléfono del cliente. _(opción avanzada)_ |
-| **Límite de llamada muerta (segundos)** | Segundos de silencio después de los cuales se considera llamada muerta. 0 = desactivado. _(opción avanzada)_ |
-| **Audio rápido** | Conjunto de audios rápidos disponibles para el agente. _(opción avanzada)_ |
-| **Música en espera** | Música que escucha el cliente cuando el agente lo pone en espera. Elige un audio de Configuración › Archivos de audio; el cambio aplica a los agentes que inicien sesión después. |
+| **Reprogramar llamadas** | El agente puede agendar una devolución. También debe tenerlo permitido en su usuario. |
+| **Asignar la próxima llamada** | A qué agente libre le llega. Ver abajo. |
+| **Música en espera** | Lo que oye el cliente en espera. Súbela en [Audios](/settings/audio). |
+| **Sonido de alerta** | Suena al entrar una llamada o un chat. _(opción avanzada)_ |
+| **Volumen de alerta** | De 0 a 100. _(opción avanzada)_ |
+| **Buscar leads** | **Habilitado** le muestra el buscador de clientes; **Deshabilitado** lo oculta. _(opción avanzada)_ |
+| **Bloquear edición de cliente** | Ve los datos, pero sus cambios no se guardan. _(opción avanzada)_ |
+| **Bloquear edición de teléfono** | **Sí**: no lo cambia. **HIDE**: además se le oculta en los listados. _(opción avanzada)_ |
+| **Audio rápido** | Audios que puede reproducir al cliente con un botón. _(opción avanzada)_ |
+| **Máximo de llamadas entrantes** | Cuántas puede recibir cada agente **en el día**. Al llegar, deja de recibir. 0 = sin límite. _(opción avanzada)_ |
+| **Máximo de agentes conectados** | Cuántos pueden estar en la campaña a la vez. 0 = sin límite. _(opción avanzada)_ |
+| **Ocultar botón de colgar** | El agente no puede terminar la llamada; cuelga el cliente. _(opción avanzada)_ |
+| **Límite de llamada muerta (segundos)** | La pantalla actual del agente no lo usa. Déjalo en 0. _(opción avanzada)_ |
+
+::: tip Dos opciones que se habilitan aparte
+**Máximo de agentes conectados** y **Ocultar botón de colgar** solo funcionan si antes se activan para todo el sistema en [Ajustes avanzados](/settings/advanced).
+:::
+
+### A quién le llega la próxima llamada
+
+| Opción | Le llega a |
+| --- | --- |
+| **Mayor espera** | Quien lleva más tiempo esperando. Es la más pareja. |
+| **Menos llamadas** | Quien ha recibido menos. |
+| **Empezó hace más tiempo** | Aquel cuya última llamada empezó antes. |
+| **Terminó hace más tiempo** | Aquel cuya última llamada terminó antes. |
+| **Nivel del usuario** | El de mayor nivel. |
+| **Prioridad en la campaña** | El de mayor prioridad asignada en la campaña. |
+| **Nivel y azar** | Al azar, con más posibilidades para los mejor calificados. |
+| **Aleatorio** | Cualquiera. |
+
+Las que terminan en «y mayor espera» desempatan por quien lleva más tiempo libre.
 
 ## Grabación
 
-| Campo | Para qué sirve |
+![Qué llamadas se graban](/img/es/camp_s_grabacion.webp)
+
+| Opción | Qué se graba |
 | --- | --- |
-| **Grabación de llamadas** | Qué llamadas se graban y si el agente puede cambiarlo. |
-| **Botón de grabación silenciada** | Muestra al agente un botón para silenciar la grabación. _(opción avanzada)_ |
+| **Todas las llamadas, el agente no puede detenerla** | Todo. Es la inicial y la recomendada para auditar. |
+| **Todas las llamadas, el agente puede detenerla** | Todo, salvo lo que el agente detenga. |
+| **Bajo demanda (la inicia el agente)** | Solo lo que el agente decida. |
+| **Nunca** | Nada. |
+
+**Botón de grabación silenciada** deja al agente silenciar un tramo, por ejemplo mientras el cliente dicta su tarjeta, sin detener la grabación. Aparece si está habilitado para todo el sistema. _(opción avanzada)_
+
+Cuando la grabación es estéreo, el agente queda a la izquierda y el cliente a la derecha. Así la [transcripción](/supervisor/recordings) distingue quién habla. Un permiso distinto en el usuario tiene prioridad sobre el de la campaña.
 
 ::: warning Avisa que grabas
 En muchos países es obligatorio informar al cliente. Agrega el aviso al guion o al mensaje de bienvenida.
