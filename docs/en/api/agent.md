@@ -48,15 +48,9 @@ At most one dial every 3 seconds per agent.
 
 ## The phone inside the CRM
 
-`login` and `embed` return `embed_url`, valid for 60 seconds:
+`login` and `embed` return `embed_url`, the address of the phone that is embedded in the page. How to place it, what it shows and how to follow the call is explained in [Phone inside your CRM](/en/api/crm-phone).
 
-```html
-<iframe src="{embed_url}" allow="microphone; autoplay" style="width:280px;height:40px;border:0"></iframe>
-```
-
-- Keep it **visible at all times**: when hidden, the browser slows it down and it stops receiving commands.
-- Reloading the page ends the session. Ask for a new address with `embed`.
-- If the agent already has Nora open, `login` returns `session: existing` and no frame is needed.
+If the agent already has Nora open, `login` returns `session: existing` and no frame is needed.
 
 ## Errors
 

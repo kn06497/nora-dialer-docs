@@ -48,15 +48,9 @@ Se admite como máximo una marcación cada 3 segundos por agente.
 
 ## El teléfono dentro del CRM
 
-`login` y `embed` devuelven `embed_url`, válida durante 60 segundos:
+`login` y `embed` devuelven `embed_url`, la dirección del teléfono que se incrusta en la página. Cómo ponerlo, qué muestra y cómo seguir la llamada está en [Teléfono dentro de tu CRM](/api/crm-phone).
 
-```html
-<iframe src="{embed_url}" allow="microphone; autoplay" style="width:280px;height:40px;border:0"></iframe>
-```
-
-- Déjalo **siempre visible**: si se oculta, el navegador lo frena y deja de recibir órdenes.
-- Al recargar la página, la sesión se cierra. Pide una dirección nueva con `embed`.
-- Si el agente ya tiene Nora abierto, `login` devuelve `session: existing` y no hace falta.
+Si el agente ya tiene Nora abierto, `login` devuelve `session: existing` y no hace falta.
 
 ## Errores
 
