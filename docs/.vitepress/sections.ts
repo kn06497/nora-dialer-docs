@@ -130,6 +130,7 @@ export const sections: Section[] = [
       { slug: 'recordings', es: 'Grabaciones', en: 'Recordings' },
       { slug: 'agent', es: 'Agente: clic para llamar', en: 'Agent: click to call' },
       { slug: 'crm-phone', es: 'Teléfono dentro de tu CRM', en: 'Phone inside your CRM' },
+      { slug: 'video-links', es: 'Enlaces de videollamada', en: 'Video call links' },
       { slug: 'video-widget', es: 'Videollamada en tu página web', en: 'Video call on your website' }
     ]
   },

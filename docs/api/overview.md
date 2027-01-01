@@ -6,6 +6,7 @@ Tu CRM u otro sistema puede usar Nora sin acceder a su base de datos.
 | --- | --- | --- |
 | [Carga de clientes](/api/leads) | Llenar las listas de marcación | Token del sistema |
 | [Grabaciones](/api/recordings) | Buscar grabaciones y descargar su audio | Token del sistema |
+| [Enlaces de videollamada](/api/video-links) | Generar un enlace para que un cliente entre por video | Token del sistema |
 | [Agente (clic para llamar)](/api/agent) | Marcar, colgar y registrar el resultado desde el CRM | Clave del sistema y token del agente |
 
 Todas las peticiones van por **HTTPS** y usan JSON. En los ejemplos, `nora.example.com` es la dirección de tu Nora.
@@ -20,6 +21,7 @@ bin/nora-engine agentapi client-create "CRM Ventas" https://crm.example.com 203.
 bin/nora-engine agentapi client-list
 bin/nora-engine agentapi client-leads <id> on      # permite cargar clientes; off lo quita
 bin/nora-engine agentapi client-recordings <id> on # permite leer las grabaciones; off lo quita
+bin/nora-engine agentapi client-video <id> on      # permite crear enlaces de videollamada; off lo quita
 bin/nora-engine agentapi client-disable <id>       # revoca la clave y sus tokens
 ```
 
@@ -35,6 +37,7 @@ Las peticiones van con un **token**, en la cabecera `Authorization: Bearer`. Cad
 | --- | --- | --- |
 | Carga de clientes | [Con la clave del sistema](#obtener-el-token) | 1 hora |
 | Grabaciones | [Con la clave del sistema](#obtener-el-token) | 1 hora |
+| Enlaces de videollamada | [Con la clave del sistema](#obtener-el-token) | 1 hora |
 | Agente | [`login`](/api/agent#iniciar-sesion-y-obtener-el-token), con la clave del sistema y el usuario del agente | 12 horas |
 
 ## Obtener el token

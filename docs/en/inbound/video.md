@@ -1,6 +1,6 @@
 # Video assistance
 
-Serve your customers by **video call**. The customer presses a button on a tablet, a screen in your store or a web page; the call enters a queue and the agent answers it in the usual console, with both of them on camera.
+Serve your customers by **video call**. The customer presses a button on a tablet, a screen in your store or a web page, or opens a link on a phone; the call enters a queue and the agent answers it in the usual console, with both of them on camera.
 
 **How to get there:** **Inbound service › Video assistance**.
 
@@ -11,6 +11,14 @@ _The people in the screenshots are illustrations._
 ::: info Optional module
 It is installed separately, because video needs its own server. Until then, the screen says "The video module is not installed yet". See [what it needs](#what-it-needs).
 :::
+
+## How the customer gets in
+
+| Way | Example | Guide |
+| --- | --- | --- |
+| **A device at your premises** | A tablet in the store with Nora's page | [Prepare the device](#_3-prepare-the-device) |
+| **A kiosk or page with your design** | A totem in your office that asks for details first | [Video call on your website](/en/api/video-widget) |
+| **A link for one customer** | Your WhatsApp bot sends an address and they open it on their phone | [Video call links](/en/api/video-links) |
 
 ## How it works
 
@@ -72,7 +80,7 @@ It is shown only once. If you lose it, create another one with **New credential*
 
 In a store, keep the browser in full screen, with screen sleep turned off and the camera permission saved.
 
-Do you want to show it inside your own page? See [Video call on your website](/en/api/video-widget).
+Would you rather have a kiosk with your brand? [Download the plugin](/en/api/video-widget#downloading-the-plugin).
 
 ## What the customer sees
 
@@ -81,6 +89,7 @@ Do you want to show it inside your own page? See [Video call on your website](/e
 - **I agree to audio and video recording of this interaction:** required to start.
 - **While waiting,** customers see themselves, but their camera is not sent until an agent answers. Their voice is recorded from the moment they start waiting.
 - **Finish:** ends the video call at any time.
+- **Mute** and **Switch camera:** the second one appears if the device has more than one, like a phone.
 - **Change credential:** only for whoever sets up the device.
 
 The page is shown in Spanish or English, depending on the language chosen in that browser.
@@ -94,6 +103,7 @@ The call arrives like any other. The video opens by itself on top of the console
 ![The agent's video window](/img/en/video-agente-panel.webp)
 
 - The title shows the **store** that is calling.
+- The blue box has the **customer's details**, if they were typed on a kiosk or came with the link. If the customer typed them, it asks to confirm them.
 - **Audio stays on the console's phone**: mute and volume work as usual.
 - The corner buttons **enlarge** or **minimize** the window.
 - **Finalizar atención** (finish) closes the video and also hangs up the call. The outcome is then saved as in any call.
@@ -132,7 +142,7 @@ In **Logged access**, each device's **⋯** menu offers:
 
 All three close any video call that device has open.
 
-**Latest 100 interactions** shows when each one started, where from, who answered, how long it lasted and how it ended. **View / download** opens the recording until its expiry date.
+**Latest 100 interactions** shows when each one started, where from (those from a link say "Link" and the customer's name), who answered, how long it lasted and how it ended. **View / download** opens the recording until its expiry date.
 
 ## Limits
 
@@ -145,6 +155,7 @@ All three close any video call that device has open.
 
 Whoever installs Nora prepares this:
 
+- To use [links](/en/api/video-links), a **customer page reachable from the Internet**.
 - A **separate server for video**, with a public address and an HTTPS certificate. Each video call is recorded as it happens, which takes a good deal of processor: size it for how many there will be at once.
 - **Storage** for the recordings, S3-compatible.
 - A **camera** on each agent's computer.

@@ -1,6 +1,6 @@
 # Videoasistencia
 
-Atiende a tus clientes por **videollamada**. El cliente pulsa un botón en una tablet, una pantalla de tu tienda o una página web; la llamada entra a una cola y el agente la contesta en su consola de siempre, viéndose los dos.
+Atiende a tus clientes por **videollamada**. El cliente pulsa un botón en una tablet, una pantalla de tu tienda o una página web, o abre un enlace en su celular; la llamada entra a una cola y el agente la contesta en su consola de siempre, viéndose los dos.
 
 **Cómo llegar:** **Atención entrante › Videoasistencia**.
 
@@ -11,6 +11,14 @@ _Las personas de las capturas son ilustraciones._
 ::: info Módulo opcional
 Se instala aparte, porque el video necesita su propio servidor. Mientras no esté, la pantalla muestra «El módulo de video aún no está instalado». Mira [qué hace falta](#que-hace-falta).
 :::
+
+## Por dónde entra el cliente
+
+| Forma | Ejemplo | Guía |
+| --- | --- | --- |
+| **Dispositivo de tu local** | Una tablet en la tienda con la página de Nora | [Preparar el dispositivo](#_3-preparar-el-dispositivo) |
+| **Kiosko o página con tu diseño** | Un tótem en tu oficina que primero pide los datos | [Videollamada en tu página web](/api/video-widget) |
+| **Enlace para un cliente** | Tu bot de WhatsApp le envía una dirección y la abre en su celular | [Enlaces de videollamada](/api/video-links) |
 
 ## Cómo funciona
 
@@ -72,7 +80,7 @@ Se muestra una sola vez. Si la pierdes, genera otra con **Nueva credencial**.
 
 Para una tienda conviene dejar el navegador a pantalla completa, sin suspensión de pantalla y con el permiso de cámara guardado.
 
-¿Quieres mostrarla dentro de tu propia página? Mira [Videollamada en tu página web](/api/video-widget).
+¿Prefieres un kiosko con tu marca? [Descarga el plugin](/api/video-widget#descargar-el-plugin).
 
 ## Lo que ve el cliente
 
@@ -81,6 +89,7 @@ Para una tienda conviene dejar el navegador a pantalla completa, sin suspensión
 - **Acepto que esta atención se grabe:** es obligatorio para empezar.
 - **Mientras espera** se ve a sí mismo, pero su cámara no se envía hasta que un agente lo atiende. Su voz sí se graba desde que empieza a esperar.
 - **Finalizar:** cierra la videollamada en cualquier momento.
+- **Silenciar** y **Cambiar cámara:** la segunda aparece si el equipo tiene más de una, como un celular.
 - **Cambiar credencial:** solo para quien configura el dispositivo.
 
 La página sale en español o en inglés según el idioma elegido en ese navegador.
@@ -94,6 +103,7 @@ La llamada entra igual que las demás. El video se abre solo, encima de la conso
 ![Ventana de video del agente](/img/es/video-agente-panel.webp)
 
 - El título muestra la **tienda** desde la que llaman.
+- El recuadro azul trae los **datos del cliente**, si los escribió en un kiosko o venían en el enlace. Si los escribió el cliente, pide confirmarlos.
 - El **audio sigue en el teléfono de la consola**: silenciar y el volumen funcionan como siempre.
 - Con los botones de la esquina se **agranda** o se **minimiza**.
 - **Finalizar atención** cierra el video y también cuelga la llamada. Después se registra el resultado, como en cualquier llamada.
@@ -130,7 +140,7 @@ En **Accesos registrados**, el menú **⋯** de cada dispositivo permite:
 
 Las tres cierran la videollamada que ese dispositivo tenga abierta.
 
-**Últimas 100 atenciones** muestra cuándo empezó cada una, desde dónde, quién atendió, cuánto duró y cómo terminó. Con **Ver / descargar** se abre la grabación, hasta la fecha en que vence.
+**Últimas 100 atenciones** muestra cuándo empezó cada una, desde dónde (las de un enlace dicen «Enlace» y el nombre del cliente), quién atendió, cuánto duró y cómo terminó. Con **Ver / descargar** se abre la grabación, hasta la fecha en que vence.
 
 ## Límites
 
@@ -143,6 +153,7 @@ Las tres cierran la videollamada que ese dispositivo tenga abierta.
 
 Lo prepara quien instala Nora:
 
+- Para usar [enlaces](/api/video-links), que la **página del cliente se abra desde Internet**.
 - Un **servidor aparte para el video**, con dirección pública y certificado HTTPS. Cada videollamada se graba en el momento, y eso consume bastante procesador: hay que dimensionarlo según cuántas habrá a la vez.
 - **Espacio** para las grabaciones, compatible con S3.
 - **Cámara** en el equipo de cada agente.
