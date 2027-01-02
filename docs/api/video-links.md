@@ -6,6 +6,10 @@ Tu sistema le pide a Nora un enlace para un cliente y se lo envía por donde qui
 
 _Las personas de las capturas son ilustraciones._
 
+::: tip ¿Solo quieres crear uno a mano?
+No hace falta programar: hazlo [desde la consola del agente o el panel](/inbound/video#crear-un-enlace-para-un-cliente).
+:::
+
 ## Cómo funciona
 
 1. Tu sistema pide el enlace con los datos del cliente.

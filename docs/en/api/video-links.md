@@ -6,6 +6,10 @@ Your system asks Nora for a link for one customer and sends it however it likes:
 
 _The people in the screenshots are illustrations._
 
+::: tip Just need to create one by hand?
+No programming needed: do it [from the agent's console or the panel](/en/inbound/video#creating-a-link-for-a-customer).
+:::
+
 ## How it works
 
 1. Your system asks for the link with the customer's details.

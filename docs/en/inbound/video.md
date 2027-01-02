@@ -18,7 +18,8 @@ It is installed separately, because video needs its own server. Until then, the 
 | --- | --- | --- |
 | **A device at your premises** | A tablet in the store with Nora's page | [Prepare the device](#_3-prepare-the-device) |
 | **A kiosk or page with your design** | A totem in your office that asks for details first | [Video call on your website](/en/api/video-widget) |
-| **A link for one customer** | Your WhatsApp bot sends an address and they open it on their phone | [Video call links](/en/api/video-links) |
+| **A link made by a person** | The agent or the supervisor sends an address and the customer opens it on a phone | [Create a link](#creating-a-link-for-a-customer) |
+| **A link made by your system** | Your WhatsApp bot sends the address | [Links through the API](/en/api/video-links) |
 
 ## How it works
 
@@ -81,6 +82,52 @@ It is shown only once. If you lose it, create another one with **New credential*
 In a store, keep the browser in full screen, with screen sleep turned off and the camera permission saved.
 
 Would you rather have a kiosk with your brand? [Download the plugin](/en/api/video-widget#downloading-the-plugin).
+
+## Creating a link for a customer
+
+The customer opens the address on a phone or computer, with nothing to install, and enters the campaign's queue. Nora creates the link; you send it from wherever you already write to them: WhatsApp, email or SMS.
+
+### From the agent's console
+
+In the bottom bar, press **Video link**. If a customer is on screen, their name and phone are already filled in:
+
+![The agent creates the link and copies it](/img/en/video-enlace-agente.webp)
+
+Press **Create link** and the address is copied: paste it in your chat with the customer.
+
+::: info The first free agent answers
+The video call enters the campaign's queue, so another agent may answer it.
+:::
+
+The button is available if the campaign has video enabled.
+
+### From the panel
+
+In **Inbound service › Video assistance**, press **Create link**:
+
+![Creating a link from the panel](/img/en/video-enlace-panel.webp)
+
+| Field | What it is for |
+| --- | --- |
+| **Campaign** | Whose queue the video call enters |
+| **Customer name** | The agent sees it next to the video |
+| **Phone** _(optional)_ | With it, the call arrives with the customer's record |
+| **Document** and **Reason** _(optional)_ | The agent sees them next to the video |
+| **Valid for** | 1 hour, 24 hours or 7 days |
+
+::: danger Copy it right away
+It is shown only once. Anyone who has the address can use it: send it only to that customer.
+:::
+
+The link is good for **one session**. If nobody answered or the connection dropped, the customer can come back until it expires.
+
+### Seeing and cancelling links
+
+**Customer links** shows the latest 50, no matter who created them:
+
+![List of customer links](/img/en/video-enlaces-lista.webp)
+
+**Created by** shows the user or the system that asked for it. With **⋯ › Cancel link** it stops working and, if the customer is in a call, the call ends.
 
 ## What the customer sees
 
@@ -155,7 +202,7 @@ All three close any video call that device has open.
 
 Whoever installs Nora prepares this:
 
-- To use [links](/en/api/video-links), a **customer page reachable from the Internet**.
+- To use [links](#creating-a-link-for-a-customer), a **customer page reachable from the Internet**.
 - A **separate server for video**, with a public address and an HTTPS certificate. Each video call is recorded as it happens, which takes a good deal of processor: size it for how many there will be at once.
 - **Storage** for the recordings, S3-compatible.
 - A **camera** on each agent's computer.
@@ -171,4 +218,4 @@ Whoever installs Nora prepares this:
 | The browser asks to allow the camera and microphone | Permission was denied. Change it in the padlock of the address bar |
 | The advisor's camera did not connect in time | The agent did not allow the camera |
 | The access is no longer authorized | It was revoked or has another credential. Paste the new one |
-| The agent does not see the video | They entered the campaign before it was enabled. They need to sign in again |
+| The agent does not see the video or the **Video link** button | They entered the campaign before it was enabled. They need to sign in again |

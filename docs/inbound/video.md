@@ -18,7 +18,8 @@ Se instala aparte, porque el video necesita su propio servidor. Mientras no est�
 | --- | --- | --- |
 | **Dispositivo de tu local** | Una tablet en la tienda con la página de Nora | [Preparar el dispositivo](#_3-preparar-el-dispositivo) |
 | **Kiosko o página con tu diseño** | Un tótem en tu oficina que primero pide los datos | [Videollamada en tu página web](/api/video-widget) |
-| **Enlace para un cliente** | Tu bot de WhatsApp le envía una dirección y la abre en su celular | [Enlaces de videollamada](/api/video-links) |
+| **Enlace que crea una persona** | El agente o el supervisor le envía una dirección y el cliente la abre en su celular | [Crear un enlace](#crear-un-enlace-para-un-cliente) |
+| **Enlace que crea tu sistema** | Tu bot de WhatsApp le envía la dirección | [Enlaces por API](/api/video-links) |
 
 ## Cómo funciona
 
@@ -81,6 +82,52 @@ Se muestra una sola vez. Si la pierdes, genera otra con **Nueva credencial**.
 Para una tienda conviene dejar el navegador a pantalla completa, sin suspensión de pantalla y con el permiso de cámara guardado.
 
 ¿Prefieres un kiosko con tu marca? [Descarga el plugin](/api/video-widget#descargar-el-plugin).
+
+## Crear un enlace para un cliente
+
+El cliente abre la dirección en su celular o computador, sin instalar nada, y entra a la cola de la campaña. Nora crea el enlace; tú lo envías por donde ya le escribes: WhatsApp, correo o SMS.
+
+### Desde la consola del agente
+
+En la barra de abajo, pulsa **Enlace de video**. Si hay un cliente en pantalla, su nombre y su teléfono ya vienen puestos:
+
+![El agente crea el enlace y lo copia](/img/es/video-enlace-agente.webp)
+
+Al pulsar **Crear enlace**, la dirección queda copiada: pégala en el chat con el cliente.
+
+::: info Lo atiende el primer agente libre
+La videollamada entra a la cola de la campaña, así que puede contestarla otro agente.
+:::
+
+El botón está disponible si la campaña tiene el video habilitado.
+
+### Desde el panel
+
+En **Atención entrante › Videoasistencia**, pulsa **Crear enlace**:
+
+![Crear un enlace desde el panel](/img/es/video-enlace-panel.webp)
+
+| Campo | Para qué sirve |
+| --- | --- |
+| **Campaña** | A qué cola entra la videollamada |
+| **Nombre del cliente** | El agente lo ve junto al video |
+| **Teléfono** _(opcional)_ | Con él, la llamada llega con la ficha del cliente |
+| **Documento** y **Motivo** _(opcionales)_ | El agente los ve junto al video |
+| **Válido por** | 1 hora, 24 horas o 7 días |
+
+::: danger Cópialo en ese momento
+Se muestra una sola vez. Quien tenga la dirección puede usarla: envíala solo a ese cliente.
+:::
+
+El enlace sirve para **una atención**. Si nadie lo atendió o se cortó la conexión, el cliente puede volver a entrar hasta que venza.
+
+### Ver y anular los enlaces
+
+**Enlaces para clientes** muestra los últimos 50, sin importar quién los creó:
+
+![Lista de enlaces para clientes](/img/es/video-enlaces-lista.webp)
+
+En **Creado por** aparece el usuario o el sistema que lo pidió. Con **⋯ › Anular enlace** deja de servir y, si el cliente está en una llamada, se corta.
 
 ## Lo que ve el cliente
 
@@ -153,7 +200,7 @@ Las tres cierran la videollamada que ese dispositivo tenga abierta.
 
 Lo prepara quien instala Nora:
 
-- Para usar [enlaces](/api/video-links), que la **página del cliente se abra desde Internet**.
+- Para usar [enlaces](#crear-un-enlace-para-un-cliente), que la **página del cliente se abra desde Internet**.
 - Un **servidor aparte para el video**, con dirección pública y certificado HTTPS. Cada videollamada se graba en el momento, y eso consume bastante procesador: hay que dimensionarlo según cuántas habrá a la vez.
 - **Espacio** para las grabaciones, compatible con S3.
 - **Cámara** en el equipo de cada agente.
@@ -169,4 +216,4 @@ Lo prepara quien instala Nora:
 | «Permite el acceso a la cámara y al micrófono en el navegador» | El permiso se negó. Cámbialo en el candado de la barra de direcciones |
 | «La cámara del asesor no se conectó a tiempo» | El agente no permitió su cámara |
 | «El acceso ya no está autorizado» | Se revocó o tiene otra credencial. Pega la nueva |
-| El agente no ve el video | Entró a la campaña antes de habilitarlo. Que vuelva a iniciar sesión |
+| El agente no ve el video ni el botón **Enlace de video** | Entró a la campaña antes de habilitarlo. Que vuelva a iniciar sesión |
